@@ -1,0 +1,190 @@
+body {
+    background-color: #fbedf7;
+}
+
+p {
+    text-align: left;
+    color: black;
+}
+
+h1 {text-align: center;}
+h2 {text-align: left;
+text-shadow: 2px 2px 4px lightcoral;}
+
+h3 {text-align: left; color: white
+}
+
+.Yo {
+   width: 300px;
+    height: auto;
+    display: block;
+    margin: auto;
+    clip-path:circle();
+}
+
+.Huesillo {
+    
+    width: 400px;
+    height: auto;
+    display: block;
+    margin: auto;
+    max-width: 100%;
+    box-shadow: 10px 10px 5px lightcoral;
+    
+    
+}
+
+.Curry {
+    width: 250px;
+    height: 250px;
+    display: block;
+    margin: auto;
+    max-width: 100%;
+    float: left;
+    filter: brightness(110%);
+    clip-path: shape(from 50% 91%, line to 90% 50%, arc to 50% 9% of 1%, arc to 10% 50% of 1%)
+  }
+
+
+.Curra {
+    width: 250px;
+    height: 250px;
+    display: block;
+    margin: auto;
+    max-width: 100%;
+    float: right;
+    border-radius: 50%;
+    
+}
+
+.CLUS {
+   width: 400px;
+    height: auto;
+    display: block;
+    margin: auto;
+    max-width: 100%;
+    box-shadow: 10px 10px 5px lightcoral;
+    
+}
+
+
+ .oswald1 {
+  font-family: "Funnel Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;  
+}
+
+
+.oswald2 {
+     font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 150;
+  font-style: normal;
+}
+
+.oswald3 {
+ font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.oswald4 {
+   font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 550;
+  font-style: normal;  
+}
+
+.Cierre
+{
+font-family: "Funnel Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-size: 25px;
+  background: -webkit-linear-gradient(hotpink, lightcoral);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent
+}
+
+
+
+iframe {
+    width: 500px;
+    height: 500px;
+    display: block;
+    margin: auto;
+    max-width: 100%;
+}
+
+
+
+.resaltado {
+  position:relative;
+}
+
+.resaltado:before{
+  content:"";
+  z-index:-1;
+  left:-0.5em;
+  top:-0.1em;
+  border-width:2px;
+  border-style:solid;
+  border-color:lightcoral;
+  position:absolute;
+  border-right-color:transparent;
+  width:100%;
+  height:1em;
+  transform:rotate(2deg);
+  opacity:0.7;
+  border-radius:50%;
+  padding:0.1em 0.25em;
+}
+
+.resaltado:after{
+  content:"";
+  z-index:-1;
+  left:-0.5em;
+  top:0.1em;
+  padding:0.1em 0.25em;
+  border-width:2px;
+  border-style:solid;
+  border-color:lightcoral;
+  border-left-color:transparent;
+  border-top-color:transparent;
+  position:absolute;
+  width:100%;
+  height:1em;
+  transform:rotate(-1deg);
+  opacity:0.7;
+  border-radius:50%;
+}
+
+#efectoid {
+font-size: 50px;
+  background: -webkit-linear-gradient(hotpink, lightcoral);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.cinta1 {
+ position:relative;
+  margin:0.1em;
+}
+.cinta1:before{
+  content:"";
+  z-index:-1;
+  left:-0.5em;
+  top:0.1em;
+  border-width:0.5em;
+  border-style:solid;
+  border-color:lightcoral;
+  position:absolute;
+  width:100%;
+  border-left-color:transparent;
+  border-right-color:transparent;
+
+}
+
